@@ -1242,3 +1242,6 @@ main.doc .b-lines li { font: 600 22px/1.3 var(--serif); padding: 14px 0; margin:
 .kudos-wall { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 0; }
 .kudos-wall li { width: 20%; }
 @media (max-width: 900px) { .kudos-wall li { width: 33.333%; } }
+.b-hero { display: flex; align-items: center; justify-content: center; gap: clamp(16px, 4vw, 40px); flex-wrap: wrap; margin: 20px 0 8px; padding: clamp(24px, 5vw, 44px) 20px; border: 1.5px solid var(--card-border); border-radius: 22px; background: var(--bg-raised); }
+.b-hero-icon { width: clamp(110px, 22vw, 168px); height: auto; border-radius: 22.5%; box-shadow: 0 10px 28px rgba(20, 18, 16, 0.18); }
+.b-hero-word { width: clamp(220px, 46vw, 380px); height: auto; }
