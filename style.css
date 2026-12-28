@@ -1203,3 +1203,6 @@ main.doc .tbl { overflow-x: auto; margin: 0 0 16px; }
 .tbl thead th { font-family: var(--serif); font-size: 18px; font-weight: 800; }
 .tbl tbody th { color: var(--muted); font-weight: 600; }
 @media (max-width: 420px) { .tbl table { font-size: 15px; } }
+.foot .listed { margin: 18px 0 14px; }
+.foot .listed a { display: inline-block; }
+.foot .listed img { width: 176px; height: auto; }
