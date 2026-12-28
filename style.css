@@ -1221,7 +1221,7 @@ main.doc .tbl { overflow-x: auto; margin: 0 0 16px; }
 @media (max-width: 520px) { .kudos-wall a { padding: 10px 4px; } .kudos-wall b { font-size: 13.5px; } .k-why { font-size: 12px; } }
 
 /* ── Menu with seven links: Story and Contact only on wide screens ── */
-@media (max-width: 660px) { .bar nav a.wide { display: none; } }
+@media (max-width: 800px) { .bar nav a.wide { display: none; } }
 
 /* ── Brand page ──────────────────────────────────────── */
 main.doc.brand { max-width: 860px; }
