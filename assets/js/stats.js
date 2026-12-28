@@ -6,7 +6,7 @@
   if (!window.fetch || !$('stats-live')) return;
 
   var SOURCES = { direct: 'Direct', search: 'Search engines', linkedin: 'LinkedIn', telegram: 'Telegram', x: 'X', youtube: 'YouTube', appstore: 'App Store', other: 'Other sites' };
-  var PAGES = { home: 'Home', privacy: 'Privacy policy', support: 'Support', stats: 'This page' };
+  var PAGES = { home: 'Home', blog: 'Blog', release: 'Release notes', 'apertus-guide': 'Apertus guide', brand: 'Brand book', privacy: 'Privacy policy', support: 'Support', stats: 'This page' };
   var nf = new Intl.NumberFormat('en-US');
   var df = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' });
   var tf = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit', timeZone: 'UTC' });

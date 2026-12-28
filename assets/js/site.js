@@ -11,9 +11,13 @@
   window.YGOR_API = API;
 
   var path = location.pathname.replace(/index\.html$/, '');
-  var m = /\/(privacy|support|stats)\/$/.exec(path);
+  var m = /\/(privacy|support|stats|brand)\/$/.exec(path);
   var page = m ? m[1] : (path === '/' ? 'home' : '');
-  if (!page || !window.fetch) return;
+  if (path === '/blog/') page = 'blog';
+  else if (path === '/blog/apertus-on-iphone/') page = 'apertus-guide';
+  else if (/^\/blog\/ygor-[\d-]+\/$/.test(path)) page = 'release';
+  // automated browsers (our own checks of the live site) are not visits
+  if (!page || !window.fetch || navigator.webdriver) return;
 
   var ref = '';
   try { ref = document.referrer ? new URL(document.referrer).hostname : ''; } catch (e) { ref = ''; }
