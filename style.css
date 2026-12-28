@@ -1174,3 +1174,23 @@ main.doc .posts li { margin: 0; }
 .posts .sum { display: block; color: var(--muted); font-size: 16px; line-height: 1.5; }
 @media (max-width: 420px) { .bar nav a.wide { display: none; } }
 @media (max-width: 385px) { .bar { padding: 14px 10px; } .bar nav a { font-size: 13px; padding: 8px 4px; } }
+
+/* ── The bar stays in view while you scroll (Nick, 28 Dec), on every page ── */
+html { scroll-padding-top: 62px; }
+.bar {
+  position: sticky; top: 0; z-index: 20; max-width: none;
+  padding: 12px max(20px, calc((100% - var(--wrap)) / 2 + 20px));
+  background: var(--bg); border-bottom: 1px solid var(--rule);
+}
+.skip { z-index: 30; }
+@supports (animation-timeline: scroll()) {
+  .bar { animation: bar-line linear both; animation-timeline: scroll(root); animation-range: 0 24px; }
+  @keyframes bar-line { from { border-bottom-color: transparent; } to { border-bottom-color: var(--rule); } }
+}
+@media (max-width: 420px) {
+  html { scroll-padding-top: 54px; }
+  .bar { padding: 6px 14px; }
+  .bar nav a { padding: 11px 6px; }
+}
+@media (max-width: 385px) { .bar { padding: 6px 10px; } .bar nav a { padding: 11px 4px; } }
+@media print { .bar { position: static; } }
