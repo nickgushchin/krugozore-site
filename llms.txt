@@ -1,6 +1,6 @@
 # Ygor
 
-> Ygor is a private AI assistant app for iPhone and iPad (iOS 26.5 or later), made in Zurich by Nick Gushchin. Open AI language models run directly on the device: chats are processed and stored on the iPhone, there is no Ygor server and no account. Formerly called Krugozore AI.
+> Ygor is a private AI assistant app for iPhone and iPad (iOS 26.5 or later), made in Zurich by Nick Gushchin. Open AI language models run directly on the device: chats are processed and stored on the iPhone, there is no Ygor server and no account.
 
 ## Key facts
 - On-device AI: models run on the iPhone; works offline once a model is downloaded.
