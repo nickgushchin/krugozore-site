@@ -1,5 +1,5 @@
 /* Ygor · ygor.app: the models section, compact.
-   Progressive enhancement: the twelve article.spec cards and the Smart Group example in #models
+   Progressive enhancement: the article.spec cards and the Smart Group example in #models
    stay the real content (and what no-JS readers and search engines see). This script reads them
    and adds three things:
    1. Ygor at the top of the section: his head opens, the old model pops out, a new one drops
