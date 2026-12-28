@@ -29,7 +29,7 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Ygor", "alternateName": ["Ygor AI", "Krugozore AI"], "url": "https://ygor.app/", "image": "https://ygor.app/assets/img/ygor-icon-512.png", "operatingSystem": "iOS 26.5 or later, iPadOS 26.5 or later, macOS 26.5 or later (Apple chip)", "applicationCategory": "ProductivityApplication", "description": "Private AI assistant for iPhone. Open AI models run on the device, chats are stored on the device, no cloud and no account.", "featureList": ["On-device AI chat", "Works offline after model download", "No account, no Ygor server", "Vision models that read photos on the device", "On-device image generation", "Optional web search with sources"], "author": {"@type": "Person", "name": "Nick Gushchin"}, "publisher": {"@type": "Organization", "name": "Ygor", "url": "https://ygor.app/", "email": "hello@ygor.app", "logo": "https://ygor.app/assets/img/ygor-icon-512.png", "address": {"@type": "PostalAddress", "addressLocality": "Zurich", "addressCountry": "CH"}}, "privacyPolicy": "https://ygor.app/privacy/", "mentions": [{"@type": "SoftwareApplication", "name": "Apple Intelligence (on-device)"}, {"@type": "SoftwareApplication", "name": "Apertus 4B"}, {"@type": "SoftwareApplication", "name": "Apertus 1.5B"}, {"@type": "SoftwareApplication", "name": "Qwen3 4B"}, {"@type": "SoftwareApplication", "name": "Qwen3 1.7B"}, {"@type": "SoftwareApplication", "name": "Qwen3-VL 4B"}, {"@type": "SoftwareApplication", "name": "Qwen3-VL 2B"}, {"@type": "SoftwareApplication", "name": "LFM2.5 2.6B"}, {"@type": "SoftwareApplication", "name": "LFM2.5 1.2B"}, {"@type": "SoftwareApplication", "name": "Gemma 4 E2B"}, {"@type": "SoftwareApplication", "name": "Granite 4.1 3B"}, {"@type": "SoftwareApplication", "name": "Ternary Bonsai 8B"}, {"@type": "SoftwareApplication", "name": "Ternary Bonsai 4B"}, {"@type": "SoftwareApplication", "name": "Bonsai Image 4B"}], "softwareVersion": "1.6", "datePublished": "2026-11-04", "dateModified": "2026-12-08", "downloadUrl": "https://apps.apple.com/app/id6812893198", "installUrl": "https://apps.apple.com/app/id6812893198", "releaseNotes": "https://ygor.app/blog/ygor-1-6/", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "Free download with every model included, up to 20 chats and 2 folders. Ygor Lifetime is an optional one-time in-app purchase that removes the limits."}, "sameAs": ["https://apps.apple.com/app/id6812893198", "https://www.linkedin.com/company/ygor-app/"]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Ygor?", "acceptedAnswer": {"@type": "Answer", "text": "Ygor is a private AI assistant app for iPhone and iPad. It runs open AI language models directly on the device, so conversations are processed and stored on your iPhone instead of in a cloud."}}, {"@type": "Question", "name": "Does Ygor send my chats to a server?", "acceptedAnswer": {"@type": "Answer", "text": "No. Ygor has no server and no account. Chats, files and photos you attach are saved in the app's storage on your iPhone. Only what you explicitly switch on leaves the device, for example a web search you start."}}, {"@type": "Question", "name": "Does Ygor work offline?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Once a model is downloaded, chatting works without an internet connection. You need the internet only to download models and for optional features such as web search."}}, {"@type": "Question", "name": "Which AI models does Ygor run?", "acceptedAnswer": {"@type": "Answer", "text": "Apple's on-device model (Apple Intelligence) plus downloadable open models: Apertus 4B and 1.5B from Switzerland (ETH Zurich and EPFL), Qwen3 4B and 1.7B, Qwen3-VL 4B and 2B (they can see photos), LFM2.5 2.6B and 1.2B by Liquid AI, Gemma 4 E2B by Google, Granite 4.1 3B by IBM, Ternary Bonsai 8B and 4B by Prism ML, and Bonsai Image 4B for making pictures on the device."}}, {"@type": "Question", "name": "Can I run Apertus on my iPhone?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Ygor runs the Swiss open model Apertus on the device, also offline. Apertus 4B needs an iPhone 15 Pro or newer. Apertus 1.5B runs on iPhone 11 or newer, except iPhone SE 2nd generation."}}, {"@type": "Question", "name": "Is a local model as good as ChatGPT?", "acceptedAnswer": {"@type": "Answer", "text": "Not for everything. Small on-device models are a little slower and know less than the largest cloud models. In exchange nothing leaves your phone. Ygor shows quality and speed ratings for every model so you can pick the right one."}}, {"@type": "Question", "name": "Who makes Ygor?", "acceptedAnswer": {"@type": "Answer", "text": "Ygor is built in Zurich, Switzerland, by Nick Gushchin, an AI transformation manager, applied-AI lecturer for executives and founder of Head of AI Club Zurich. Write to hello@ygor.app."}}]}</script>
 <link rel="preload" href="assets/fonts/Fraunces.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=202612286">
+<link rel="stylesheet" href="style.css?v=202612287">
 <script src="assets/js/site.js" defer></script>
 <script src="assets/js/subscribe.js" defer></script>
 <script src="assets/js/stories.js?v=202611042106" defer></script>
@@ -47,9 +47,10 @@
     <a class="wide" href="#story">Story</a>
     <a href="#models">Models</a>
     <a href="blog/">Blog</a>
+    <a href="#kudos">Kudos</a>
     <a href="#privacy">Privacy</a>
     <a href="#faq">FAQ</a>
-    <a href="#contact">Contact</a>
+    <a class="wide" href="#contact">Contact</a>
   </nav>
 </header>
 
@@ -477,37 +478,25 @@
   <div class="kudos-inner">
     <p class="eyebrow">Kudos</p>
     <h2 id="kudos-title">Ygor didn't do this&nbsp;alone</h2>
-    <p class="kudos-lede">A lab assistant carries other people's work. These are the people and projects Ygor relies on, and why each one is here.</p>
-    <h3>The brains <span>Every model in Ygor was made by someone else.</span></h3>
-    <dl>
-      <div><dt><a href="https://huggingface.co/swiss-ai" rel="noopener">Swiss AI Initiative</a></dt><dd>They made Apertus at ETH Zurich and EPFL and published the versions for Apple chips that Ygor uses. It is the model Ygor suggests first.</dd></div>
-      <div><dt><a href="https://huggingface.co/Qwen" rel="noopener">Alibaba Cloud, Qwen team</a></dt><dd>They made Qwen3 and Qwen3-VL, the models in Ygor that think step by step and read photos.</dd></div>
-      <div><dt><a href="https://www.liquid.ai/" rel="noopener">Liquid AI</a></dt><dd>They made LFM2.5, the small and fast models that fit older iPhones.</dd></div>
-      <div><dt><a href="https://deepmind.google/models/gemma/" rel="noopener">Google DeepMind</a></dt><dd>They made Gemma 4, the compact all-rounder in Ygor.</dd></div>
-      <div><dt><a href="https://www.ibm.com/granite" rel="noopener">IBM</a></dt><dd>They made Granite 4.1, a dependable model for weather and web lookups.</dd></div>
-      <div><dt><a href="https://huggingface.co/prism-ml" rel="noopener">Prism ML</a></dt><dd>They made the Bonsai models, which pack a big model into a small download, and Bonsai Image for pictures.</dd></div>
-      <div><dt><a href="https://bfl.ai/" rel="noopener">Black Forest Labs</a></dt><dd>They made FLUX.2 klein, the picture model that Bonsai Image is built from.</dd></div>
-      <div><dt><a href="https://www.apple.com/apple-intelligence/" rel="noopener">Apple</a></dt><dd>Apple Intelligence answers in Ygor without any download, on the iPhones that have it.</dd></div>
-    </dl>
-    <h3>The engine <span>What makes a model run on a phone.</span></h3>
-    <dl>
-      <div><dt><a href="https://github.com/ml-explore/mlx" rel="noopener">MLX by Apple</a></dt><dd>The open software that runs every downloaded model on the iPhone's own chip.</dd></div>
-      <div><dt><a href="https://huggingface.co/" rel="noopener">Hugging Face</a></dt><dd>Every model file Ygor downloads comes from here, free and without an account. Their open software also turns your words into the pieces a model reads.</dd></div>
-    </dl>
-    <h3>The helpers <span>They answer only when you switch them on.</span></h3>
-    <dl>
-      <div><dt><a href="https://parallel.ai/" rel="noopener">Parallel Search</a></dt><dd>It runs Ygor's optional web search. It gets a short query, never your chat.</dd></div>
-      <div><dt><a href="https://open-meteo.com/" rel="noopener">Open-Meteo</a></dt><dd>Free weather forecasts for the weather tool, without an account.</dd></div>
-      <div><dt><a href="https://www.openstreetmap.org/" rel="noopener">OpenStreetMap</a></dt><dd>It finds the place you name, so the weather tool knows where to look.</dd></div>
-      <div><dt><a href="https://commons.wikimedia.org/" rel="noopener">Wikimedia Commons</a></dt><dd>Free pictures with their source for web answers, and the 1906 recording of Maple Leaf Rag in the story above.</dd></div>
-    </dl>
-    <h3>Where Ygor is listed <span>Sites that list or review Ygor.</span></h3>
-    <dl>
-      <div><dt><a href="https://ipip.fyi/apps/ygor-private-on-device-ai?ref=badge" rel="noopener">iPip</a></dt><dd>A small directory of iPhone and iPad apps by independent makers. Ygor has its launch day there on 4 January 2027.</dd></div>
-      <div><dt><a href="https://www.promptquorum.com/power-local-llm/ygor-review" rel="noopener">PromptQuorum</a></dt><dd>An independent review of Ygor from December 2026. They read our pages and did not test the app.</dd></div>
-    </dl>
-    <p class="kudos-badge"><a href="https://ipip.fyi/apps/ygor-private-on-device-ai?ref=badge"><img src="assets/img/ipip-badge-light.svg" alt="Ygor: Private On-Device AI on iPip" width="220" height="56" loading="lazy"></a></p>
-    <p class="kudos-note">This is a thank-you list. None of these companies or projects is a partner of Ygor, and none of them endorses it. Names and marks belong to their owners.</p>
+    <p class="kudos-lede">Fifteen teams and projects whose work Ygor carries, and why each one is here.</p>
+    <ul class="kudos-wall">
+      <li><a href="https://huggingface.co/swiss-ai" rel="noopener"><span class="k-logo"><img src="assets/img/brand/swissai.webp" alt="" width="48" height="48" loading="lazy"></span><b>Swiss AI Initiative</b><span class="k-why">Made Apertus, the Swiss model Ygor suggests first.</span></a></li>
+      <li><a href="https://huggingface.co/Qwen" rel="noopener"><span class="k-logo"><img src="assets/img/kudos/qwen.svg" alt="" width="48" height="48" loading="lazy"></span><b>Qwen, Alibaba Cloud</b><span class="k-why">Made Qwen3, the models that think and read photos.</span></a></li>
+      <li><a href="https://www.liquid.ai/" rel="noopener"><span class="k-logo"><img src="assets/img/brand/liquid.webp" alt="" width="48" height="48" loading="lazy"></span><b>Liquid AI</b><span class="k-why">Made LFM2.5, small and fast for older iPhones.</span></a></li>
+      <li><a href="https://deepmind.google/models/gemma/" rel="noopener"><span class="k-logo"><img src="assets/img/kudos/google.svg" alt="" width="48" height="48" loading="lazy"></span><b>Google DeepMind</b><span class="k-why">Made Gemma 4, the compact all-rounder.</span></a></li>
+      <li><a href="https://www.ibm.com/granite" rel="noopener"><span class="k-logo"><img src="assets/img/kudos/ibm.svg" alt="" width="48" height="48" loading="lazy"></span><b>IBM</b><span class="k-why">Made Granite 4.1, steady with weather and web.</span></a></li>
+      <li><a href="https://huggingface.co/prism-ml" rel="noopener"><span class="k-logo"><img src="assets/img/brand/prism.webp" alt="" width="48" height="48" loading="lazy"></span><b>Prism ML</b><span class="k-why">Made Bonsai, big models in small downloads.</span></a></li>
+      <li><a href="https://bfl.ai/" rel="noopener"><span class="k-logo"><img src="assets/img/kudos/bfl.svg" alt="" width="48" height="48" loading="lazy"></span><b>Black Forest Labs</b><span class="k-why">Made FLUX.2 klein, the base of Bonsai Image.</span></a></li>
+      <li><a href="https://github.com/ml-explore/mlx" rel="noopener"><span class="k-logo"><img src="assets/img/brand/apple.svg" alt="" width="48" height="48" loading="lazy"></span><b>Apple</b><span class="k-why">Apple Intelligence, and MLX, which runs each model on the chip.</span></a></li>
+      <li><a href="https://huggingface.co/" rel="noopener"><span class="k-logo"><img src="assets/img/kudos/huggingface.svg" alt="" width="48" height="48" loading="lazy"></span><b>Hugging Face</b><span class="k-why">Hosts every model file Ygor downloads.</span></a></li>
+      <li><a href="https://parallel.ai/" rel="noopener"><span class="k-logo"><img src="assets/img/kudos/parallel.svg" alt="" width="48" height="48" loading="lazy"></span><b>Parallel</b><span class="k-why">Runs the optional web search.</span></a></li>
+      <li><a href="https://open-meteo.com/" rel="noopener"><span class="k-logo"><img src="assets/img/kudos/openmeteo.png" alt="" width="48" height="48" loading="lazy"></span><b>Open-Meteo</b><span class="k-why">Free forecasts for the weather tool.</span></a></li>
+      <li><a href="https://www.openstreetmap.org/" rel="noopener"><span class="k-logo"><img src="assets/img/kudos/openstreetmap.svg" alt="" width="48" height="48" loading="lazy"></span><b>OpenStreetMap</b><span class="k-why">Finds the place you ask about.</span></a></li>
+      <li><a href="https://commons.wikimedia.org/" rel="noopener"><span class="k-logo"><img src="assets/img/kudos/wikimediacommons.svg" alt="" width="48" height="48" loading="lazy"></span><b>Wikimedia Commons</b><span class="k-why">Free pictures, each with its source.</span></a></li>
+      <li><a href="https://ipip.fyi/apps/ygor-private-on-device-ai?ref=badge" rel="noopener"><span class="k-logo"><img src="assets/img/kudos/ipip.svg" alt="" width="48" height="48" loading="lazy"></span><b>iPip</b><span class="k-why">Lists Ygor among independent iPhone apps.</span></a></li>
+      <li><a href="https://www.promptquorum.com/power-local-llm/ygor-review" rel="noopener"><span class="k-logo"><img src="assets/img/kudos/promptquorum.svg" alt="" width="48" height="48" loading="lazy"></span><b>PromptQuorum</b><span class="k-why">Reviewed Ygor in December 2026.</span></a></li>
+    </ul>
+    <p class="kudos-note">A thank-you list. None of them is a partner of Ygor or endorses it. Names and logos belong to their owners.</p>
   </div>
 </section>
 
@@ -572,7 +561,7 @@
 </main>
 
 <footer class="foot">
-  <p>© 2026 Nick Gushchin <span aria-hidden="true">·</span> <a href="privacy/">Privacy</a> <span aria-hidden="true">·</span> <a href="support/">Support</a> <span aria-hidden="true">·</span> <a href="blog/">Blog</a> <span aria-hidden="true">·</span> <a href="#kudos">Kudos</a> <span aria-hidden="true">·</span> <a href="stats/">Stats</a> <span aria-hidden="true">·</span> <a href="mailto:hello@ygor.app">Contact</a></p>
+  <p>© 2026 Nick Gushchin <span aria-hidden="true">·</span> <a href="privacy/">Privacy</a> <span aria-hidden="true">·</span> <a href="support/">Support</a> <span aria-hidden="true">·</span> <a href="blog/">Blog</a> <span aria-hidden="true">·</span> <a href="brand/">Brand</a> <span aria-hidden="true">·</span> <a href="stats/">Stats</a> <span aria-hidden="true">·</span> <a href="mailto:hello@ygor.app">Contact</a></p>
   <p class="made">Made in <svg class="ch" viewBox="0 0 32 32" role="img" aria-label="Swiss flag"><rect width="32" height="32" rx="3" fill="#DA291C"/><path d="M13 6h6v7h7v6h-7v7h-6v-7H6v-6h7z" fill="#fff"/></svg> Switzerland<br><span class="city">Zurich</span></p>
 </footer>
 </body>
