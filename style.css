@@ -1147,3 +1147,30 @@ main.doc .bars li { margin: 0; min-width: 0; height: 100%; position: relative; }
 .qa summary::after { content: "+"; color: var(--orange); font: 400 24px/1 var(--sans); }
 .qa[open] summary::after { content: "–"; }
 .qa p { margin: 12px 0 0; line-height: 1.6; opacity: 0.85; }
+
+/* ── Blog ────────────────────────────────────────────── */
+main.doc .crumb { margin: 8px 0 0; font-size: 15px; font-weight: 600; }
+main.post h1 { font-size: clamp(32px, 6vw, 48px); margin-top: 10px; }
+main.post .meta { margin-bottom: 20px; }
+.cover { width: 100%; border-radius: 18px; margin: 0 0 26px; }
+.shots { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 28px 0 8px; }
+.shots figure, .scene-fig { margin: 0; }
+.shots img { border-radius: 18px; }
+.scene-fig { max-width: 340px; margin: 28px auto 8px; }
+.scene-fig img { border-radius: 12px; }
+main.doc figcaption { color: var(--muted); font-size: 14px; line-height: 1.4; margin-top: 8px; text-align: center; }
+main.doc .get { margin: 40px 0 28px; }
+main.doc .get a { display: inline-block; }
+main.doc .about { color: var(--muted); font-size: 15px; border-top: 1.5px solid var(--rule); padding-top: 18px; margin-top: 32px; }
+.pn { display: flex; justify-content: space-between; gap: 16px; font-weight: 600; margin-top: 22px; }
+main.doc.blog { max-width: 960px; }
+main.doc .posts { list-style: none; padding: 0; margin: 32px 0 0; display: grid; gap: 36px 28px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); }
+main.doc .posts li { margin: 0; }
+.posts a { display: block; color: var(--fg); text-decoration: none; }
+.posts img { width: 100%; border-radius: 16px; margin-bottom: 14px; }
+.posts .when { display: block; color: var(--muted); font-size: 14px; }
+.posts strong { display: block; font: 800 23px/1.2 var(--serif); margin: 4px 0 8px; text-wrap: balance; }
+.posts a:hover strong { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.15em; }
+.posts .sum { display: block; color: var(--muted); font-size: 16px; line-height: 1.5; }
+@media (max-width: 420px) { .bar nav a.wide { display: none; } }
+@media (max-width: 385px) { .bar { padding: 14px 10px; } .bar nav a { font-size: 13px; padding: 8px 4px; } }
