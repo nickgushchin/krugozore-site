@@ -370,7 +370,7 @@
 
   // ---- 2. The compact list -------------------------------------------------------------
   var TAGS = ['text', 'vision', 'image', 'tools', 'reasoning', 'code'];
-  var SORTS = [['', 'Apple, then size'], ['size', 'Smallest first'], ['quality', 'Best quality'], ['speed', 'Fastest'], ['name', 'Name']];
+  var SORTS = [['', 'Apple, Swiss, then size'], ['size', 'Smallest first'], ['quality', 'Best quality'], ['speed', 'Fastest'], ['name', 'Name']];
   var picked = {}, sortBy = '';
 
   var mx = document.createElement('div');
@@ -443,7 +443,11 @@
       var x = a[sortBy[0]], y = b[sortBy[0]];
       return rated(x, y) || (y - x) || a.mb - b.mb;
     }
-    // default as in the app: Apple Intelligence, then smallest to largest, pictures after text
+    // default: Apple Intelligence, then Apertus (4B first, as in the app; Nick, 28 Dec), then smallest to largest, pictures after text
+    function lead(m) { return m.brand === 'apple' ? 0 : m.brand === 'swissai' ? 1 : 2; }
+    var la = lead(a), lb = lead(b);
+    if (la !== lb) return la - lb;
+    if (la === 1) return b.mb - a.mb;
     var ia = a.caps.image ? 1 : 0, ib = b.caps.image ? 1 : 0;
     return (ia - ib) || a.mb - b.mb;
   }
