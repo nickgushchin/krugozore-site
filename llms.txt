@@ -19,6 +19,7 @@
 - [Home](https://ygor.app/): what Ygor is, how it works, the models, privacy, FAQ
 - [How to run Apertus on your iPhone, offline](https://ygor.app/blog/apertus-on-iphone/): sizes, supported iPhones, steps, limits, FAQ
 - [Blog](https://ygor.app/blog/): release notes for every version, 1.1 to 1.6 (RSS: https://ygor.app/blog/feed.xml)
+- [Kudos](https://ygor.app/#kudos): the model makers, software and services Ygor relies on, and why each is named. A thank-you list, not partners.
 - [Privacy policy](https://ygor.app/privacy/)
 - [Support](https://ygor.app/support/)
 - [Stats](https://ygor.app/stats/): public website statistics, counted without cookies or IP addresses
