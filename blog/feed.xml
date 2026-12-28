@@ -3,8 +3,9 @@
 <title>Ygor blog</title>
 <link>https://ygor.app/blog/</link>
 <atom:link href="https://ygor.app/blog/feed.xml" rel="self" type="application/rss+xml"/>
-<description>What each version of Ygor, the private AI app for iPhone, added, changed and fixed.</description>
+<description>Guides to private AI on iPhone, and what each version of Ygor added, changed and fixed.</description>
 <language>en</language>
+<item><title>How to run Apertus on your iPhone, offline</title><link>https://ygor.app/blog/apertus-on-iphone/</link><guid>https://ygor.app/blog/apertus-on-iphone/</guid><pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate><description>Run the Swiss open model Apertus on an iPhone without internet: which size fits your phone, the steps, and what it can&#x27;t do.</description></item>
 <item><title>Ygor 1.6: Apertus, the Swiss open model, runs on your iPhone</title><link>https://ygor.app/blog/ygor-1-6/</link><guid>https://ygor.app/blog/ygor-1-6/</guid><pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate><description>Ygor 1.6 adds Apertus 4B and 1.5B from ETH Zurich and EPFL, web answers (beta), and model cards with the maker, country and flag.</description></item>
 <item><title>Ygor 1.5: fuller answers from long documents with Go deeper</title><link>https://ygor.app/blog/ygor-1-5/</link><guid>https://ygor.app/blog/ygor-1-5/</guid><pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate><description>Ygor 1.5 adds Go deeper for long documents and web results, runs one answer at a time, and keeps your question when an answer stops.</description></item>
 <item><title>Ygor 1.4: local units, web pictures and a clearer privacy shield</title><link>https://ygor.app/blog/ygor-1-4/</link><guid>https://ygor.app/blog/ygor-1-4/</guid><pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate><description>Ygor 1.4 answers in your own units, shows web pictures from Wikimedia Commons with their source, and makes the privacy shield clearer.</description></item>
