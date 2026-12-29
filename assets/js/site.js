@@ -15,7 +15,7 @@
   var page = m ? m[1] : (path === '/' ? 'home' : '');
   if (path === '/blog/') page = 'blog';
   else if (path === '/blog/apertus-on-iphone/') page = 'apertus-guide';
-  else if (/^\/blog\/ygor-[\d-]+\/$/.test(path)) page = 'release';
+  else if (/^\/blog\/ygor-[\w-]+\/$/.test(path)) page = 'release';
   // automated browsers (our own checks of the live site) are not visits
   if (!page || !window.fetch || navigator.webdriver) return;
 
