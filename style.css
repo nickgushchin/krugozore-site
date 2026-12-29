@@ -1245,3 +1245,5 @@ main.doc .b-lines li { font: 600 22px/1.3 var(--serif); padding: 14px 0; margin:
 .b-hero { display: flex; align-items: center; justify-content: center; gap: clamp(16px, 4vw, 40px); flex-wrap: wrap; margin: 20px 0 8px; padding: clamp(24px, 5vw, 44px) 20px; border: 1.5px solid var(--card-border); border-radius: 22px; background: var(--bg-raised); }
 .b-hero-icon { width: clamp(110px, 22vw, 168px); height: auto; border-radius: 22.5%; box-shadow: 0 10px 28px rgba(20, 18, 16, 0.18); }
 .b-hero-word { width: clamp(220px, 46vw, 380px); height: auto; }
+.wide-fig { margin: 28px auto 8px; max-width: 460px; }
+.wide-fig img { border-radius: 18px; border: 1.5px solid var(--card-border); }
